@@ -26,9 +26,48 @@ Chat plugin/framework for **Nonebot2** with **Onebot V11 adapter**.
 
 ### Issue不用模板一律不看！
 
+
 *本插件更面向于有Nonebot2基础或插件开发者以及有LLM API开发/使用经验的用户！*
 
 不推荐直接调用**resources.py的**方法，而是通过插件API进行调用。
+
+### 对于源码
+
+警告！本插件源码可能含有以下内容
+
+<details><summary>
+
+~~点我开始赤史~~
+</summary>
+
+《三角形具有稳定性》
+```python
+if:
+    if:
+        if:
+            if:
+            else:
+        else:
+    else:
+else:
+```
+《无意义分支》
+```python
+if a:do()
+else:pass
+
+```
+《如判断》
+```python
+if True:
+    todo()
+#或者说
+while True:
+    todo()
+    break
+```
+</details>
+
 
 ## 特性
 
