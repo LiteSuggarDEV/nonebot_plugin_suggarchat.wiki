@@ -39,3 +39,7 @@ Chat plugin/framework for **Nonebot2** with **Onebot V11 adapter**.
 - 合并转发/引用消息解析支持（只会解析纯文本/at消息段，如果您不理解这是什么意思，你可以理解为丢给LLM的信息只有"@a 你好"这样的格式，会在下文介绍提及）
 - “伪人模式”-聊群自动随机概率回复功能
 - 会话控制
+
+## 讨论
+
+QQ 交流群: [链接](https://qm.qq.com/q/PFcfb4296m)
