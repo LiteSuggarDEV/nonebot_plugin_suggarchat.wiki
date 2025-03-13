@@ -14,11 +14,21 @@ Chat plugin/framework for **Nonebot2** with **Onebot V11 adapter**.
 
 
 
-
+</div>
 
 
 ## 描述
 适用于**Nonebot2**的**Onebot V11 适配器**的高可扩展性LLM聊天插件
+
+## 温馨提示
+
+**可能会与其他插件冲突**，比如导致指令无法触发，我的设计目的只是为了一个纯粹的聊天机器人，问题请提交到[ISSUE](https://github.com/JohnRichard4096/nonebot_plugin_suggarchat/issues)。
+
+### Issue不用模板一律不看！
+
+*本插件更面向于有Nonebot2基础或插件开发者以及有LLM API开发/使用经验的用户！*
+
+不推荐直接调用**resources.py的**方法，而是通过插件API进行调用。
 
 ## 特性
 
