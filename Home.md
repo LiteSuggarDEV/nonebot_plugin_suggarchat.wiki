@@ -72,6 +72,7 @@ while True:
 ## 特性
 
 - OpenAI API 支持
+- DeepSeek 兼容
 - 高扩展性接口提供
 - 允许注册LLM 协议适配器
 - QQ群组聊天支持
