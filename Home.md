@@ -9,7 +9,7 @@
 [![Python Version](https://img.shields.io/badge/python-3.9+-blue?logo=python&style=flat-square)](https://www.python.org/)
 [![NoneBot Version](https://img.shields.io/badge/nonebot2-2.0.0rc4+-blue?style=flat-square)](https://nonebot.dev/)
 [![License](https://img.shields.io/github/license/JohnRichard4096/nonebot_plugin_suggarchat?style=flat-square)](LICENSE)
-[![QQ Group](https://img.shields.io/badge/QQ%E7%BE%A4-12345678-blue?style=flat-square)](https://qm.qq.com/q/PFcfb4296m)
+[![QQ Group](https://img.shields.io/badge/QQ%E7%BE%A4-1002495699-blue?style=flat-square)](https://qm.qq.com/q/PFcfb4296m)
 
 </div>
 
@@ -72,3 +72,14 @@ if condition1:
         # 备用方案
 else:
     # 保底策略
+```
+```python
+# 薛定谔的条件分支
+if True:
+    execute_critical_code()
+else:
+    # 理论上永不执行
+    launch_missile()  # 请放心，这里永远不会运行
+```
+
+</details>
