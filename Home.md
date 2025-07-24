@@ -6,8 +6,8 @@
   <h3>高扩展性大模型聊天框架</h3>
 
 [![PyPI Version](https://img.shields.io/pypi/v/nonebot-plugin-suggarchat?color=blue&style=flat-square)](https://pypi.org/project/nonebot-plugin-suggarchat/)
-[![Python Version](https://img.shields.io/badge/python-3.9+-blue?logo=python&style=flat-square)](https://www.python.org/)
-[![NoneBot Version](https://img.shields.io/badge/nonebot2-2.0.0rc4+-blue?style=flat-square)](https://nonebot.dev/)
+[![Python Version](https://img.shields.io/badge/python-3.10+-blue?logo=python&style=flat-square)](https://www.python.org/)
+[![NoneBot Version](https://img.shields.io/badge/nonebot2-2.4.0+-blue?style=flat-square)](https://nonebot.dev/)
 [![License](https://img.shields.io/github/license/JohnRichard4096/nonebot_plugin_suggarchat?style=flat-square)](LICENSE)
 [![QQ Group](https://img.shields.io/badge/QQ%E7%BE%A4-1002495699-blue?style=flat-square)](https://qm.qq.com/q/PFcfb4296m)
 
